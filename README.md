@@ -6,10 +6,11 @@
 
 <br>
 
-<div align="center">
-  <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/85cb9521-97c0-4a65-9358-7db8099fac7f"
-       width="280"
-       alt="Girl coding on laptop"/>
-</div>
 
+
+<div align="center">
+  <img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif"
+       width="300"
+       alt="Aesthetic anime girl"/>
+</div>
 </div>
