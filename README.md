@@ -5,12 +5,5 @@
 <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=23&duration=2500&pause=1000&color=C4B5FD&center=true&vCenter=true&width=700&height=60&lines=%F0%9F%92%BB+Tech+Enthusiast;%F0%9F%91%A9%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB+Aspiring+Web+Developer;%F0%9F%93%8A+Data+Analyst;%F0%9F%A4%96+Prompt+Engineer" />
 
 <br>
-
-
-
-<div align="center">
-  <img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif"
-       width="300"
-       alt="Aesthetic anime girl"/>
-</div>
+<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/231375ce-58a3-4c3b-85c8-44ea51d1318f" width="250" />
 </div>
